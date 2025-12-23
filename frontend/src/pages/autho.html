@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="services/css/style.css" rel="stylesheet"/>
+    <script src="../path/to/flowbite/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+
+</head>
+<body class="dark:bg-black min-h-screen flex flex-col">
+
+    <header class="fixed top-0 left-0 right-0 z-20 p-4 bg-violet-600 sm:p-6">
+        <div class="max-w-screen-xl mx-auto w-full sm:flex sm:items-center sm:justify-between">
+            <a href="main_page.html" class="hover:underline text-sm text-white font-medium sm:text-center">Назад</a>
+        </div>
+
+    </header>
+
+
+    <main class="flex min-h-screen items-center justify-center">
+        <div id="autho_conteiner" class="w-full max-w-sm p-6 border border-default rounded-lg shadow-lg">        
+            <div id="login_form" class="transition-opacity ">
+                <h1 id="error"></h1>
+                <form action="#">
+                    <h5 class="text-xl font-semibold mb-6">Вход в аккаунт</h5>
+                    <div class="mb-4">
+                        <label for="email" class="block mb-2.5 text-sm font-medium">Email</label>
+                        <input type="email" id="email" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="example@company.com" required />
+                        <h1 id="error_email"></h1>
+                    </div>
+                    <div>
+                        <label for="password" class="block mb-2.5 text-sm font-medium">Пароль</label>
+                        <input type="password" id="password" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="•••••••••" required />
+                        <h1 id="error_password"></h1>
+                    </div>
+                    <button type="button" id="login_button" class="text-white mt-7 bg-violet-500  hover:bg-violet-700 shadow-xs font-medium rounded-lg text-sm px-4 py-2.5  w-full mb-3">Войти</button>
+                    <div class="text-sm font-medium text-body">Нет аккаунта?<a id="show_registr" class="text-fg-brand hover:underline">Зарегистрироваться</a></div>
+                </form>
+            </div>
+
+            <div id="registr_form" class="hidden transition-opacity">
+                <form action="#">
+                    <h5 class="text-xl font-semibold mb-6">Регистрация</h5>
+                    <div class="mb-4">
+                        <label for="email" class="block mb-2.5 text-sm font-medium">Email</label>
+                        <input type="email" id="email" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="example@company.com" required />
+                    </div>
+                                        <div class="mb-4">
+                        <label for="text" class="block mb-2.5 text-sm font-medium">Email</label>
+                        <input type="text" id="surname" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="Артёмов" required />
+                    </div>
+                    <div class="mb-4">
+                        <label for="password" class="block mb-2.5 text-sm font-medium">Пароль</label>
+                        <input type="password" id="password" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="•••••••••" required />
+                    </div>
+                    <div>
+                        <label for="password" class="block mb-2.5 text-sm font-medium">Повторите пароль</label>
+                        <input type="password" id="confirm_password" class="border border-default text-sm rounded-lg focus:ring-violet-700 focus:border-violet-700 block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="•••••••••" required />
+                    </div>
+                    <button type="button" id="registr_button" class="text-white mt-7 bg-violet-500  hover:bg-violet-700 shadow-xs font-medium rounded-lg text-sm px-4 py-2.5  w-full mb-3">Войти</button>
+                    <div class="text-sm font-medium text-body">Уже есть аккаунт?<a id="show_login" class="ml-2 text-violet-700 hover:underline">Войти</a></div>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+
+<footer class="right-0 left-0 mt-20 rounded-base bg-violet-600">
+      <div class="w-full max-w-screen-xl mx-auto p-4 sm:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+          <a href="main_page.html" class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse">
+            <img src="../assets/fly.jpg" class="h-7" alt="Logo" />
+            <span class="text-white text-heading self-center text-2xl font-semibold whitespace-nowrap">ФлайБро</span>
+          </a>
+          <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-body sm:mb-0">
+            <li><a href="main_page.html" class="text-white hover:underline me-4 sm:me-6">Главная</a></li>
+            <li><a href="autho.html" class="text-white hover:underline me-4 sm:me-6">Вход/Регистрация</a></li>
+          </ul>
+        </div>
+        <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+        <span class="block text-sm text-body text-white sm:text-center">
+            <a href="main_page.html" class="hover:underline">ФлайБро</a>. Все права проверены.
+        </span>
+      </div>
+    </footer>
+    <script type="module" src="../services/js/autho.js"></script>
+    <script type="module" src="../../../backend/functions/login.js"></script>
+    <script type="module" src="../../../backend/functions/registration.js"></script>
+  </body>
+</html>
